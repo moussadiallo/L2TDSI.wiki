@@ -1,0 +1,1 @@
+L' objectif de mon projet est de concevoir un site web  pour les élèves sénégalais afin de mettre fin a leurs interrogations :Qu'est ce que je dois faire après le bac et quel métier dois-je exercer.Ce site va les montrer la compatibilité qui existe entre les séries et les filières des universités , et celle qui existe entre les filières et les métiers.   

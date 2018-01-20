@@ -1,2 +1,0 @@
-Mon projet est de créer un site web dynamique pour les étudiants sénégalais afin de leur permettre de découvrir les offres de stages et de recrutement dans les entreprises et startups leur permettant ainsi d'appliquer voire approfondir leurs connaissances et retrouver le milieu professionnel. A cet effet toutes informations concernant l’éducation sera diffusée à travers le site.
- 

@@ -1,0 +1,3 @@
+**__Réunir l'Afrique sans les frontières:__**
+Les relations africaines ne doivent plus se limiter au sport et à la politique qui seules ne 
+font que creuser les préjugés inter-populaires. Ainsi,ce projet apportera une touche sociale, une complémentarité ,une solidarité entre les peuple. Bref ce projet vise à créer un site web qui permettra aux internautes d'échanger sur l'entrepreneuriat en Afrique, les sciences et techniques, les technologies, des projets en Afrique et de donner des modèles de réussite aux jeune africains afin de les dissuader de se jeter dans l'immigration clandestines.
